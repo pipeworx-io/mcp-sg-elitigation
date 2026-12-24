@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-sg-elitigation",
+  "version": "0.1.0",
+  "description": "sg-elitigation: Singapore court judgments published on eLitigation (elitigation.sg), the Singapore Courts' public judgments site: Supreme Court (Court of Appeal, Appellate Division, High Court, Singapore International Commercial Court) and State Courts.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-sg-elitigation": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "sg-elitigation"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-sg-elitigation.git"
+  },
+  "mcpName": "io.github.pipeworx-io/sg-elitigation",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "sg-elitigation",
+    "gatewaySlug": "sg-elitigation",
+    "sourceHash": "v1-96d2e052240877a6502e522c749ed01b47e5d2cc6750ebb5e1e340ce686b628c",
+    "sourceCommit": "2452784cafe060b10af4df1a5e88aa20ab22222e"
+  }
+}
